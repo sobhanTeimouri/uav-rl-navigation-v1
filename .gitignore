@@ -2,17 +2,20 @@
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
 # Virtual env
 venv/
+.env/
 
-# Models & outputs
+# Models and logs
 models/
-results/
+logs/
 *.zip
 
-# OS
+# OS files
 .DS_Store
 
-# Logs
+# Pygame cache
 *.log
+
